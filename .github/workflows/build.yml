@@ -76,7 +76,7 @@ jobs:
           key: hf-e5-small-v1
       - name: Embed passages
         timeout-minutes: 40
-        run: npm install --no-audit --no-fund --silent && node scripts/embed.mjs
+        run: ONNXRUNTIME_NODE_INSTALL_CUDA=skip npm install --no-audit --no-fund && node scripts/embed.mjs
       - name: Test 17 questions
         continue-on-error: true
         run: |

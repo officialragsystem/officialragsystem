@@ -106,6 +106,14 @@ def pdf_pages_text(pdf):
 
 
 def ocr_page(pdf, n):
+    try:
+        return _ocr_page(pdf, n)
+    except Exception as e:   # one bad page must not lose the whole document
+        print(f"    page {n}: OCR skipped ({e.__class__.__name__})", flush=True)
+        return ""
+
+
+def _ocr_page(pdf, n):
     with tempfile.TemporaryDirectory() as d:
         base = os.path.join(d, "p")
         subprocess.run(["pdftoppm", "-r", "250", "-gray", "-png", "-f", str(n), "-l", str(n), str(pdf), base],
@@ -114,7 +122,7 @@ def ocr_page(pdf, n):
         if not imgs:
             return ""
         r = subprocess.run(["tesseract", str(imgs[0]), "-", "-l", "hin+eng", "--psm", "3"],
-                           capture_output=True, timeout=300, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+                           capture_output=True, timeout=180, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
         return r.stdout.decode("utf-8", "replace")
 
 
