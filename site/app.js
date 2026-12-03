@@ -1,9 +1,11 @@
 import { Engine, tokens } from './search.js';
+import { TAX, BY_ID, childrenOf, parentOf, pathLabel } from './taxonomy.js';
 const $ = (s) => document.querySelector(s);
 const TJS = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.2';
 let eng, docs, extractor = null, smartLoading = null;
 const groups = new Set();
 let latestOnly = false;
+let topic = null, auto = true, topicCount = {};   // chosen category; auto = use the category detected in the question
 
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const statusTag = { latest: ['latest', 'Latest'], amendment: ['latest', 'Amendment (in force)'], superseded: ['superseded', 'Superseded'], unknown: ['', 'Status not verified'] };
@@ -12,6 +14,8 @@ async function load() {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   const [d, c, p, m] = await Promise.all(['docs', 'chunks', 'portals', 'meta'].map(n => fetch(`data/${n}.json`).then(r => r.json())));
   docs = d; eng = new Engine(d, c);
+  topicCount = await fetch('data/topics.json').then(r => r.json()).catch(() => ({}));
+  renderTopics();
   $('#portals').innerHTML = p.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('');
   $('#meta').textContent = `${m.docs} documents, ${m.chunks} passages. Updated ${m.built}.` + (m.failed.length ? ` ${m.failed.length} source(s) could not be fetched on the last run.` : '');
   $('#doclist').innerHTML = d.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> (${esc(x.date || 'no date')}, ${statusTag[x.status][1]}${x.ocr_pages ? `, ${x.ocr_pages} scanned pages` : ''})</li>`).join('');
@@ -20,6 +24,41 @@ async function load() {
   const q = new URLSearchParams(location.search).get('q');
   if (q) { $('#q').value = q; run(); }
 }
+
+// Topic > Subtopic > Category chips. Choosing one limits results to passages filed there.
+function chipRow(nodes, sel) {
+  return nodes.filter(n => topicCount[n.id]).map(n => `<button type="button" class="chip" data-t="${n.id}" aria-pressed="${sel === n.id || (sel || '').startsWith(n.id + '/')}">${esc(n.en)}<span class="n">${topicCount[n.id]}</span></button>`).join('');
+}
+function renderTopics() {
+  if (!Object.keys(topicCount).length) return;
+  $('#topics').hidden = false;
+  const parts = topic ? topic.split('/') : [];
+  const tops = TAX.filter(n => !n.id.includes('/') && (!topic || n.id === parts[0]));
+  $('#t1').innerHTML = chipRow(tops, topic) + (topic ? '<button type="button" class="chip" data-t="">All topics</button>' : '');
+  $('#tsum').textContent = topic ? `Topic: ${pathLabel(topic)}` : 'Browse by topic';
+  if (topic) $('#topics').open = true;
+  $('#t2').innerHTML = parts[0] ? chipRow(childrenOf(parts[0]).filter(n => parts.length < 3 || n.id === parts[0] + '/' + parts[1]), topic) : '';
+  $('#t3').innerHTML = parts[1] ? chipRow(childrenOf(parts[0] + '/' + parts[1]), topic) : '';
+}
+$('#topics').onclick = (e) => {
+  const b = e.target.closest('[data-t]'); if (!b) return;
+  const id = b.dataset.t;
+  topic = !id ? null : topic === id ? parentOf(id) : id;   // tap again: go one level up
+  auto = true; renderTopics(); run();
+};
+function showDetected(r) {
+  const box = $('#detected');
+  const msg = topic ? `Showing only: <b>${esc(pathLabel(topic))}</b> <button type="button" data-act="clear">Show all topics</button>`
+    : r.detected && r.detected.length ? `Detected topic: <b>${r.detected.map(id => esc(pathLabel(id))).join('</b> and <b>')}</b> (matching rules shown first) <button type="button" data-act="off">Ignore topic</button>`
+    : !auto ? `Topic detection is off for this search. <button type="button" data-act="on">Use detected topic</button>` : '';
+  box.innerHTML = msg; box.hidden = !msg;
+}
+$('#detected').onclick = (e) => {
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  if (a.dataset.act === 'clear') { topic = null; renderTopics(); $('#topics').open = false; }
+  else auto = a.dataset.act === 'on';
+  run();
+};
 
 async function enableSmart() {
   if (smartLoading) return smartLoading;
@@ -51,14 +90,15 @@ function citation(d, ch) {
 
 async function run() {
   const q = $('#q').value.trim();
-  if (!q || !eng) return;
-  history.replaceState(null, '', '?q=' + encodeURIComponent(q));
+  if (!eng || (!q && !topic)) { $('#detected').hidden = true; if (eng) $('#out').innerHTML = ''; return; }
+  history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
   let qv = null;
-  if ($('#smart').checked) {
+  if (q && $('#smart').checked) {
     await enableSmart();
     if (extractor) { const t = await extractor('query: ' + q, { pooling: 'mean', normalize: true }); qv = Array.from(t.data, x => x * 127); }
   }
-  const r = eng.search(q, { groups: groups.size ? groups : null, latestOnly, qv });
+  const r = eng.search(q, { groups: groups.size ? groups : null, latestOnly, qv, topic, auto });
+  showDetected(r);
   const out = $('#out');
   if (!r.confident) {
     $('#status').textContent = '';
@@ -67,11 +107,13 @@ async function run() {
     return;
   }
   const words = r.words.concat(tokens(q, true));
-  $('#status').textContent = `${r.results.length} passages. Best first.`;
+  $('#status').textContent = r.browse ? `${r.results.length} passages filed under this topic.` : `${r.results.length} passages. Best first.`;
   out.innerHTML = r.results.map((x, n) => {
     const ch = eng.chunks[x.i], d = docs[ch[0]], st = statusTag[d.status];
-    return `<article class="card"><h2>${esc(d.title)}</h2>
-      <div class="tags">${ch[2] ? `<span class="tag">Rule/para ${esc(ch[2])}</span>` : ''}<span class="tag">${d.html ? 'Section' : 'Page'} ${ch[1]}</span>
+    const cats = (ch[5] || []).filter(([, w]) => w > 10).slice(0, 2).map(([id]) => `<span class="tag topic">${esc(pathLabel(id))}</span>`).join('');
+    const exact = !r.browse && n === 0 && x.fit >= 0.75;
+    return `<article class="card">${exact ? '<div class="best">Best match for the detected topic</div>' : ''}<h2>${esc(d.title)}</h2>
+      <div class="tags">${cats}${ch[2] ? `<span class="tag">Rule/para ${esc(ch[2])}</span>` : ''}<span class="tag">${d.html ? 'Section' : 'Page'} ${ch[1]}</span>
       ${d.date ? `<span class="tag">${esc(d.date)}</span>` : ''}<span class="tag ${st[0]}">${st[1]}</span>${ch[3] === 'o' ? '<span class="tag ocr">Scanned page, check original</span>' : ''}</div>
       <p class="passage">${highlight(ch[4], words)}</p>
       <div class="actions"><a href="${esc(docLink(d, ch[1]))}" target="_blank" rel="noopener">Open document</a>
@@ -84,12 +126,12 @@ async function run() {
   out.querySelectorAll('[data-more]').forEach(b => b.onclick = () => { b.closest('.card').querySelector('.passage').classList.toggle('open'); });
 }
 
-$('#f').onsubmit = (e) => { e.preventDefault(); run(); };
+$('#f').onsubmit = (e) => { e.preventDefault(); auto = true; run(); };
 $('#chips').onclick = (e) => {
   const b = e.target.closest('.chip'); if (!b) return;
   const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on);
   if (b.id === 'latest') latestOnly = on; else on ? groups.add(b.dataset.g) : groups.delete(b.dataset.g);
-  if ($('#q').value.trim()) run();
+  if ($('#q').value.trim() || topic) run();
 };
 $('#smart').onchange = (e) => { try { localStorage.setItem('smart', e.target.checked ? '1' : '0'); } catch {} if (e.target.checked) enableSmart(); };
 load().catch(e => { $('#status').textContent = 'Could not load the documents. Check your connection and reload.'; console.error(e); });

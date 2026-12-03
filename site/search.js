@@ -1,6 +1,9 @@
 // Search engine shared by the phone page (browser) and the test script (Node).
 // Keyword search is BM25 over passages. Optional semantic search uses precomputed
 // multilingual-e5-small vectors; results are fused by reciprocal rank.
+// Every passage is filed under Topic > Subtopic > Category (taxonomy.js). The topic named in the
+// question is detected and passages filed under it are ranked first.
+import { detectTopics, parentOf, topOf, BY_ID } from './taxonomy.js';
 
 const STOP = new Set(('a an the of and or to in on at by for with from as is are was were be been being this that these those it its ' +
   'what which who whom whose when where why how can could should would will shall may might must do does did ' +
@@ -11,7 +14,8 @@ const STOP = new Set(('a an the of and or to in on at by for with from as is are
 // Domain phrases and Hindi words -> English terms used in the documents.
 const SYN = [
   [/\bltc\b/, 'leave travel concession'], [/\bel\b|earned leave/, 'earned leave'], [/\bhpl\b/, 'half pay leave'],
-  [/\bcl\b/, 'casual leave'], [/\bccl\b|child care/, 'child care leave'], [/\bda\b/, 'dearness allowance'],
+  [/\bcl\b|\bc\.\s*l\b|\bc\.\s*leave/, 'casual leave'], [/1\s*\/\s*3|one[- ]?third|एक तिहाई/, 'short casual leave late attendance 3rd'],
+  [/half[- ]?day|आधे? दिन/, 'half day'], [/\beol\b|extra[- ]?ordinary/, 'extraordinary leave'], [/abortion|miscarriage|गर्भपात/, 'miscarriage abortion'], [/\bccl\b|child care/, 'child care leave'], [/\bda\b/, 'dearness allowance'],
   [/\bhra\b/, 'house rent allowance'], [/\bgpf\b/, 'general provident fund'], [/\bta\b/, 'travelling allowance'],
   [/\bmacp\b|\bacp\b/, 'assured career progression'], [/\brti\b/, 'information public information officer'],
   [/time limit|how many days|within how long|reply|respond/, 'within days period'], [/encash|नकदीकरण|नकद/, 'encashment'],
@@ -71,7 +75,22 @@ export class Engine {
     this.avg = total / Math.max(1, this.N);
     this.vocab = null;
     this.emb = null;
+    this.tags = chunks.map(c => c[5] || []);
   }
+  // How well passage i fits the detected/selected category id: 1 = filed there, 0.35 = filed one level up, 0 = elsewhere.
+  topicFit(i, id) {
+    let best = 0;
+    for (const [t, w] of this.tags[i]) {
+      let f = 0;
+      if (t === id || t.startsWith(id + '/')) f = 1;
+      else if (id.startsWith(t + '/')) f = 0.35;
+      else if (parentOf(t) && parentOf(t) === parentOf(id)) f = 0.1;
+      best = Math.max(best, f * (w <= 10 ? 0.15 : 0.5 + w / 200));   // weight 10 = contents page
+    }
+    const d = this.docs[this.chunks[i][0]], home = BY_ID.get(topOf(id)).home;
+    return best && home && home.test(d.cat) ? Math.min(1.4, best * 1.5) : best;   // main rule book for the topic first
+  }
+  inTopic(i, id) { return this.tags[i].some(([t]) => t === id || t.startsWith(id + '/')); }
   idf(t) { const a = this.post.get(t); const df = a ? a.length / 2 : 0; return Math.log(1 + (this.N - df + 0.5) / (df + 0.5)); }
   expand(t) {
     if (this.post.has(t) || t.length < 4 || !/^[a-z]+$/.test(t)) return [t];
@@ -142,14 +161,22 @@ export class Engine {
     return out.slice(0, 200);
   }
   search(q, opts = {}) {
-    const { groups: G = null, latestOnly = false, qv = null, perDoc = 3, k = 10 } = opts;
+    const { groups: G = null, latestOnly = false, qv = null, perDoc = 3, k = 10, topic = null, auto = true } = opts;
     const allowed = (i) => {
       const d = this.docs[this.chunks[i][0]];
+      if (topic && !this.inTopic(i, topic)) return false;
       if (G && !G.has(d.group)) return false;
       if (latestOnly && d.status === 'superseded') return false;
       return true;
     };
+    const detected = auto ? detectTopics(q).filter(id => !topic || id === topic || id.startsWith(topic + '/')) : [];
+    const fit = (i) => detected.length ? Math.max(...detected.map(id => this.topicFit(i, id))) : 0;
+    if (!q.trim() && topic) return this.browse(topic, allowed, k);
     const kw = this.keyword(q, allowed);
+    if (detected.length) {   // passages filed under the detected category go first
+      for (const x of kw.list) { x.fit = fit(x.i); x.s *= 1 + 4 * x.fit; }
+      kw.list.sort((a, b) => b.s - a.s);
+    }
     let ranked = kw.list.slice(0, 200).map((x, r) => ({ ...x, kr: r }));
     let sem = null;
     if (qv && this.emb) {
@@ -157,15 +184,18 @@ export class Engine {
       const m = new Map();
       ranked.forEach((x, r) => m.set(x.i, { i: x.i, f: 1 / (60 + r), cov: x.cov }));
       sem.forEach((x, r) => { const e = m.get(x.i) || { i: x.i, f: 0, cov: kw.mainCov(x.i) }; e.f += 0.7 / (60 + r); e.cos = x.s; m.set(x.i, e); });
+      if (detected.length) for (const e of m.values()) { e.fit = fit(e.i); e.f *= 1 + 4 * e.fit; }
       ranked = [...m.values()].sort((a, b) => b.f - a.f);
     }
     const top = ranked[0];
     const topCos = sem && sem.length ? sem[0].s : 0;
     const kwTop = kw.list[0];
     const mainCov = kwTop ? kw.mainCov(kwTop.i) : 0;
+    const topFit = top ? (top.fit ?? fit(top.i)) : 0;
     const confident = !!top && (
       (kw.nMain > 0 && mainCov >= 0.6) ||
-      (sem && topCos >= 0.88));
+      (sem && topCos >= 0.88) ||
+      (topFit >= 0.75 && (top.cov ?? kw.mainCov(top.i)) >= 0.3));   // filed under the exact category named
     const perDocCount = new Map(), results = [];
     for (const x of ranked) {
       const di = this.chunks[x.i][0];
@@ -185,7 +215,20 @@ export class Engine {
       if (hit) docScore.set(di, (docScore.get(di) || 0) + 0.05 * hit);
     });
     const similarDocs = [...docScore.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(e => e[0]);
-    return { confident, results, similarDocs, mainCov, topCos, words: groups_words(this.parse(q).groups) };
+    return { confident, results, similarDocs, mainCov, topCos, detected, words: groups_words(this.parse(q).groups) };
+  }
+  // No question typed, category chosen: list the passages filed there, strongest first, latest versions first.
+  browse(topic, allowed, k) {
+    const list = [];
+    for (let i = 0; i < this.N; i++) if (allowed(i)) {
+      const d = this.docs[this.chunks[i][0]];
+      const w = Math.max(...this.tags[i].filter(([t]) => t === topic || t.startsWith(topic + '/')).map(([, w]) => w));
+      list.push({ i, s: w * (d.status === 'superseded' ? 0.8 : 1) * (this.tags[i][0][0] === topic ? 1.2 : 1) });
+    }
+    list.sort((a, b) => b.s - a.s);
+    const perDocCount = new Map(), results = [];
+    for (const x of list) { const di = this.chunks[x.i][0]; const n = perDocCount.get(di) || 0; if (n >= 4) continue; perDocCount.set(di, n + 1); results.push(x); if (results.length >= k * 2) break; }
+    return { confident: results.length > 0, browse: true, results, similarDocs: [], mainCov: 0, topCos: 0, detected: [topic], words: [] };
   }
 }
 

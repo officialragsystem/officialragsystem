@@ -27,8 +27,16 @@
     <button type="button" class="chip" data-g="other" aria-pressed="false">Other</button>
     <button type="button" class="chip" id="latest" aria-pressed="false">Latest only</button>
   </div>
+  <details class="topics" id="topics" hidden>
+    <summary id="tsum">Browse by topic</summary>
+    <div class="small">Tap a topic, then a subtopic. Tap again to go back.</div>
+    <div class="chips" id="t1"></div>
+    <div class="chips sub" id="t2"></div>
+    <div class="chips sub" id="t3"></div>
+  </details>
   <label class="smart"><input type="checkbox" id="smart"> Smart search: matches meaning and Hindi (one-time download, about 120 MB)</label>
   <div id="status" class="status">Loading documents…</div>
+  <div id="detected" class="detected" hidden></div>
   <div id="out"></div>
   <details id="portalsBox">
     <summary>Portals (login or link only)</summary>
