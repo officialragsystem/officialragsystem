@@ -82,6 +82,7 @@ jobs:
       - name: Test questions (general + every leave type)
         continue-on-error: true
         run: |
+          node scripts/test_websearch.mjs | tail -1
           node scripts/test_queries.mjs | tee test-keyword.txt
           node scripts/test_queries.mjs --smart | tee test-smart.txt
           { echo '## Keyword'; echo '```'; cat test-keyword.txt; echo '```'; echo '## Smart'; echo '```'; cat test-smart.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

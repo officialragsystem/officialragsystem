@@ -116,6 +116,7 @@ export class Engine {
   }
   keyword(q, allowed) {
     const { groups, nMain, rule } = this.parse(q);
+    const askOrder = /\b(orders?|instructions?|circulars?|letters?|forms?|sanction\w*|portal|delegat\w*|deo|proforma|apply|application)\b|आदेश|निर्देश|पत्र|प्रपत्र/i.test(q);
     const score = new Float32Array(this.N);
     const k1 = 1.2, b = 0.75;
     const gIdf = groups.map(g => Math.max(...g.map(t => this.post.has(t) ? this.idf(t) : this.idf('__none__'))));
@@ -140,7 +141,8 @@ export class Engine {
       groups.forEach((g, gi) => { const w = gIdf[gi] * (gi < nMain ? 1 : 0.5); tot += w; if (gi < 32 && hitMask[i] & (1 << gi)) cov += w; });
       const c = tot ? cov / tot : 0;
       const d = this.docs[this.chunks[i][0]];
-      const boost = d.status === 'superseded' ? 0.85 : 1;
+      // Departmental orders/forms rank below the rule book unless the question asks for an order, form or sanction.
+      const boost = (d.status === 'superseded' ? 0.85 : 1) * (d.raw_status === 'current_instruction' && !askOrder ? 0.5 : 1);
       list.push({ i, s: score[i] * (0.5 + c) * boost, cov: c });
     }
     list.sort((a, b) => b.s - a.s);

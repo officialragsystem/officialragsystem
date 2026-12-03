@@ -61,6 +61,10 @@ const T = [
   ['dearness allowance', ['R006'], 'allowance/da', null],
   ['ACP scale', ['R004', 'R020'], 'pay/acp', null],
   ['extension of probation', ['R056', 'R003', 'R017', 'R019'], 'service/probation', null],
+  ['CCL application form', ['R090'], 'leave/ccl', null],
+  ['CCL sanction by DEO', ['R087', 'R088'], 'leave/ccl', null],
+  ['medical reimbursement', ['R091', 'R092', 'R093'], 'allowance/medical', null],
+  ['medical reimbursement package rates empanelled hospital', ['R091', 'R092'], 'allowance/medical', null],
 ];
 let embed = null;
 if (fs.existsSync('site/data/emb.bin') && process.argv.includes('--smart')) {
