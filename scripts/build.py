@@ -108,27 +108,40 @@ def pdf_pages_text(pdf):
 def ocr_page(pdf, n):
     with tempfile.TemporaryDirectory() as d:
         base = os.path.join(d, "p")
-        subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-f", str(n), "-l", str(n), str(pdf), base],
+        subprocess.run(["pdftoppm", "-r", "250", "-gray", "-png", "-f", str(n), "-l", str(n), str(pdf), base],
                        capture_output=True, timeout=300)
         imgs = sorted(Path(d).glob("p*.png"))
         if not imgs:
             return ""
         r = subprocess.run(["tesseract", str(imgs[0]), "-", "-l", "hin+eng", "--psm", "3"],
-                           capture_output=True, timeout=300)
+                           capture_output=True, timeout=300, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
         return r.stdout.decode("utf-8", "replace")
 
 
-def extract_pdf(pdf):
+def extract_pdf(pdf, prior=None):
+    """Returns (pages, complete). OCR pages already done in an earlier partial run are reused."""
     pages = pdf_pages_text(pdf)
-    todo = [i for i, t in enumerate(pages) if needs_ocr(t)][:MAX_OCR_PAGES]
-    result = [{"n": i + 1, "text": t, "m": "t"} for i, t in enumerate(pages)]
+    done = {p["n"]: p for p in (prior or []) if p.get("m") == "o"}
+    result = [done.get(i + 1) or {"n": i + 1, "text": t, "m": "t"} for i, t in enumerate(pages)]
+    todo = [i for i, t in enumerate(pages) if needs_ocr(t) and (i + 1) not in done][:MAX_OCR_PAGES]
+    complete = True
     if todo:
-        print(f"    OCR {len(todo)} of {len(pages)} pages", flush=True)
+        print(f"    OCR {len(todo)} of {len(pages)} pages ({len(done)} reused)", flush=True)
+
+        def job(i):
+            if time.time() - T0 > BUDGET:
+                return None
+            return ocr_page(pdf, i + 1)
         with ThreadPoolExecutor(OCR_WORKERS) as ex:
-            for i, txt in zip(todo, ex.map(lambda i: ocr_page(pdf, i + 1), todo)):
+            for i, txt in zip(todo, ex.map(job, todo)):
+                if txt is None:
+                    complete = False
+                    continue
                 if sum(c.isalnum() for c in txt) > sum(c.isalnum() for c in pages[i]) * 0.5:
                     result[i] = {"n": i + 1, "text": txt, "m": "o"}
-    return result
+                else:
+                    result[i]["m"] = "t"
+    return result, complete
 
 
 def extract_html(raw):
@@ -232,14 +245,16 @@ def main():
             else:
                 raw, ctype = fetch(url)
             sha = hashlib.sha256(raw).hexdigest()
-            if cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET):
+            if cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET and not cached["sha256"].startswith("partial")):
                 status.append([rid, "unchanged", ""])
             else:
                 if raw[:5] == b"%PDF-":
                     with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
                         f.write(raw)
-                    pages = extract_pdf(f.name)
+                    pages, complete = extract_pdf(f.name, cached["pages"] if cached else None)
                     os.unlink(f.name)
+                    if not complete:
+                        sha = "partial:" + sha   # forces the next run to finish the OCR
                 elif "html" in ctype or raw.lstrip()[:1] == b"<":
                     pages = extract_html(raw)
                 else:
@@ -247,7 +262,7 @@ def main():
                 cached = {"id": rid, "url": url, "sha256": sha,
                           "fetched": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "pages": pages}
                 cache.write_text(json.dumps(cached, ensure_ascii=False), "utf-8")
-                status.append([rid, "updated", f"{len(pages)} pages"])
+                status.append([rid, "updated" if not cached["sha256"].startswith("partial") else "partial", f"{len(pages)} pages"])
         except Exception as e:
             print(f"    FAILED: {e}", flush=True)
             status.append([rid, "failed" if not cached else "failed_using_cache", str(e)])
