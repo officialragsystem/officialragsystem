@@ -1,5 +1,6 @@
 import { Engine, tokens } from './search.js';
 import { TAX, BY_ID, childrenOf, parentOf, pathLabel } from './taxonomy.js';
+import { webBox, wireWebBox } from './websearch.js';
 const $ = (s) => document.querySelector(s);
 const TJS = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.2';
 let eng, docs, extractor = null, smartLoading = null;
@@ -102,8 +103,9 @@ async function run() {
   const out = $('#out');
   if (!r.confident) {
     $('#status').textContent = '';
-    out.innerHTML = `<div class="warn"><b>No confident match.</b> No passage clearly answers this. These documents are the closest; open them to check.` +
-      `<ol>${r.similarDocs.map(di => { const d = docs[di]; return `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a> <span class="small">(${esc(d.date || '')}, ${statusTag[d.status][1]})</span></li>`; }).join('') || '<li>No related document found.</li>'}</ol></div>`;
+    out.innerHTML = `<div class="warn"><b>No confident match.</b> No passage in the verified library clearly answers this. Search the official websites below, or open the closest documents listed after it.</div>` +
+      webBox(q, true) + `<div class="warn">Closest documents in the library:<ol>${r.similarDocs.map(di => { const d = docs[di]; return `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a> <span class="small">(${esc(d.date || '')}, ${statusTag[d.status][1]})</span></li>`; }).join('') || '<li>No related document found.</li>'}</ol></div>`;
+    wireWebBox(out);
     return;
   }
   const words = r.words.concat(tokens(q, true));
@@ -118,7 +120,8 @@ async function run() {
       <p class="passage">${highlight(ch[4], words)}</p>
       <div class="actions"><a href="${esc(docLink(d, ch[1]))}" target="_blank" rel="noopener">Open document</a>
       <button type="button" data-cite="${n}">Copy citation</button><button type="button" data-more="${n}">Show full passage</button></div></article>`;
-  }).join('');
+  }).join('') + (r.browse ? '' : webBox(q, false));
+  wireWebBox(out);
   out.querySelectorAll('[data-cite]').forEach(b => b.onclick = async () => {
     const x = r.results[+b.dataset.cite], ch = eng.chunks[x.i];
     try { await navigator.clipboard.writeText(citation(docs[ch[0]], ch)); b.textContent = 'Copied'; } catch { prompt('Copy this citation:', citation(docs[ch[0]], ch)); }
