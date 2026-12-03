@@ -1,5 +1,5 @@
 id,result,detail
-R001,failed,ConnectTimeout
+R001,updated,283 pages
 R002,skipped,unreachable
 R003,unchanged,
 R004,unchanged,
@@ -54,13 +54,13 @@ R052,unchanged,
 R053,unchanged,
 R054,unchanged,
 R055,unchanged,
-R056,failed,ConnectTimeout
-R057,failed,ConnectTimeout
-R058,failed,ConnectTimeout
-R059,failed,ConnectTimeout
-R060,failed,ConnectTimeout
-R061,failed,ConnectTimeout
-R062,failed,ConnectTimeout
+R056,updated,13 pages
+R057,updated,21 pages
+R058,updated,10 pages
+R059,updated,11 pages
+R060,updated,18 pages
+R061,updated,21 pages
+R062,updated,13 pages
 R074,unchanged,
 R075,unchanged,
 R076,unchanged,
@@ -72,5 +72,5 @@ R081,unchanged,
 R082,unchanged,
 R083,unchanged,
 R084,unchanged,
-R085,updated,22 pages
+R085,unchanged,
 R086,unchanged,
