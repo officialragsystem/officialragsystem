@@ -174,7 +174,10 @@ def extract_html(raw):
 
 # ---------- chunking ----------
 RULE_LINE = re.compile(
-    r"^\s{0,12}(?:Rule\s+|Section\s+|नियम\s+)?((?:\d{1,3}|[०-९]{1,3})[A-Z]?(?:\.\d{1,2})?)\s?[.\-]\s*(?:\(1\)|[A-Zऀ-ॿ\"'(])")
+    # "Rule 109:-" / "नियम 94:-" / "Section 7." or HCS style "44. Grant of Maternity leave.—"
+    r"^\s{0,12}(?:(?:Rule|RULE|Section|नियम)\s+((?:\d{1,3}|[०-९]{1,3})[A-Z]?)\s*[.:\-–—]"
+    r"|((?:\d{1,3})[A-Z]?)\.\s+[A-Z\"'][^\n]{2,90}?[.:]\s?[-–—▬―]+"
+    r"|(\d{1,3}[A-Z]?)\.\s*\(1\))")
 RULE_IN_TITLE = re.compile(r"Rule[- ]?(\d{1,3}[A-Z]?(?:\s?\(\w+\))*)", re.I)
 
 
@@ -199,7 +202,7 @@ def chunk_doc(pages, title_rule):
                 blocks.append((buf_rule, buf))
                 buf, buf_rule = [], None
             if m and buf_rule is None:
-                buf_rule = m.group(1)
+                buf_rule = m.group(1) or m.group(2) or m.group(3)
             buf.append(ln)
             if sum(len(x) for x in buf) > 1100:
                 blocks.append((buf_rule, buf))
@@ -249,7 +252,12 @@ def main():
             continue
         try:
             upload = UPLOADS / f"{rid}.pdf"
-            if upload.exists():
+            if os.environ.get("OFFLINE") == "1":   # local preview: use saved text only
+                if not cached:
+                    raise RuntimeError("offline, no saved text")
+                raw, ctype = b"", ""
+                status.append([rid, "offline", ""])
+            elif upload.exists():
                 raw, ctype = upload.read_bytes(), "application/pdf"
             else:
                 try:
@@ -264,8 +272,10 @@ def main():
                         print("    using copy from uploads release", flush=True)
                     except requests.RequestException:
                         raise e
-            sha = hashlib.sha256(raw).hexdigest()
-            if cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET and not cached["sha256"].startswith("partial")):
+            sha = hashlib.sha256(raw).hexdigest() if raw else cached["sha256"]
+            if not raw:
+                pass
+            elif cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET and not cached["sha256"].startswith("partial")):
                 status.append([rid, "unchanged", ""])
             else:
                 if raw[:5] == b"%PDF-":
