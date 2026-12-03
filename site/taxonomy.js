@@ -67,7 +67,7 @@ export const TAX = [
   { id: 'allowance/hra', en: 'House rent allowance', hi: 'मकान किराया भत्ता', k: R('house rent allowance'), q: R('\\bhra\\b|house rent|मकान किराया'), need: 1 },
   { id: 'allowance/ltc', en: 'Leave travel concession', hi: 'अवकाश यात्रा रियायत', k: R('leave travel concession|\\bltc\\b'), q: R('\\bltc\\b|leave travel'), need: 1 },
   { id: 'allowance/children', en: 'Children education allowance', hi: 'बाल शिक्षा भत्ता', k: R('children education allowance|hostel subsidy'), q: R('children education|hostel subsidy|बाल शिक्षा'), need: 1 },
-  { id: 'allowance/medical', en: 'Medical allowance / reimbursement', hi: 'चिकित्सा भत्ता', k: R('medical allowance|medical reimbursement|fixed medical'), q: R('medical (allowance|reimburse)|चिकित्सा'), need: 1 },
+  { id: 'allowance/medical', home: R('Medical reimbursement'), en: 'Medical allowance / reimbursement', hi: 'चिकित्सा भत्ता', k: R('medical allowance|medical reimbursement|fixed medical'), q: R('medical (allowance|reimburse)|चिकित्सा'), need: 1 },
   { id: 'allowance/advance', en: 'Advances (house, vehicle, festival)', hi: 'अग्रिम', k: R('house building advance|(motor|car|scooter|vehicle|computer|festival) advance|advance for (the )?(purchase|construction)'), q: R('house building|vehicle advance|car advance|festival advance|computer advance|गृह निर्माण'), need: 1 },
   { id: 'allowance/other', en: 'Other allowances (conveyance, special, washing)', hi: 'अन्य भत्ते', k: R('conveyance allowance|special allowance|washing allowance|uniform allowance|cash handling|risk allowance|night duty'), q: R('conveyance|special allowance|washing|uniform|cash handling|risk allowance|night duty'), need: 1 },
 
