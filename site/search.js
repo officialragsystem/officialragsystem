@@ -156,14 +156,15 @@ export class Engine {
       sem = this.semantic(qv, allowed);
       const m = new Map();
       ranked.forEach((x, r) => m.set(x.i, { i: x.i, f: 1 / (60 + r), cov: x.cov }));
-      sem.forEach((x, r) => { const e = m.get(x.i) || { i: x.i, f: 0, cov: kw.mainCov(x.i) }; e.f += 1 / (60 + r); e.cos = x.s; m.set(x.i, e); });
+      sem.forEach((x, r) => { const e = m.get(x.i) || { i: x.i, f: 0, cov: kw.mainCov(x.i) }; e.f += 0.7 / (60 + r); e.cos = x.s; m.set(x.i, e); });
       ranked = [...m.values()].sort((a, b) => b.f - a.f);
     }
     const top = ranked[0];
     const topCos = sem && sem.length ? sem[0].s : 0;
-    const mainCov = top ? kw.mainCov(top.i) : 0;
+    const kwTop = kw.list[0];
+    const mainCov = kwTop ? kw.mainCov(kwTop.i) : 0;
     const confident = !!top && (
-      (kw.nMain > 0 && mainCov >= 0.6 && kw.list.length > 0) ||
+      (kw.nMain > 0 && mainCov >= 0.6) ||
       (sem && topCos >= 0.88));
     const perDocCount = new Map(), results = [];
     for (const x of ranked) {
