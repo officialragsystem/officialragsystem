@@ -1,0 +1,101 @@
+name: Build search and publish
+
+on:
+  schedule:
+    - cron: "30 1 * * 1"   # every Monday 07:00 IST
+  push:
+    branches: [main]
+    paths: ["registry/**", "scripts/**", "site/**", "data/uploads/**", ".github/workflows/build.yml"]
+  workflow_dispatch:
+    inputs:
+      add_url:
+        description: "Optional: link to a new PDF to add"
+        required: false
+      add_title:
+        description: "Title of the new document"
+        required: false
+      add_category:
+        description: "Category"
+        type: choice
+        options: ["Other", "Haryana Education Code", "Haryana School Education Rules", "Haryana School Education Act 1995", "RTE", "RTI", "HCS Rules 2016 - General", "HCS Rules 2016 - Pay", "HCS Rules 2016 - Leave", "HCS Rules 2016 - TA", "HCS Rules 2016 - Allowances", "HCS Rules 2016 - GPF", "HCS Rules 2016 - Pension", "HCS Rules 2016 - Conduct", "HCS Rules 2016 - Punishment and Appeal"]
+        default: "Other"
+      add_date:
+        description: "Date of the document (YYYY-MM-DD)"
+        required: false
+      add_status:
+        description: "Version status"
+        type: choice
+        options: ["current", "current_amendment", "superseded"]
+        default: "current"
+      force_rebuild:
+        description: "Re-extract every document (slow)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-hin tesseract-ocr-eng >/dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests beautifulsoup4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Add document from form
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.add_url != '' }}
+        env:
+          ADD_URL: ${{ inputs.add_url }}
+          ADD_TITLE: ${{ inputs.add_title }}
+          ADD_CATEGORY: ${{ inputs.add_category }}
+          ADD_DATE: ${{ inputs.add_date }}
+          ADD_STATUS: ${{ inputs.add_status }}
+        run: python scripts/add_row.py
+      - name: Fetch, extract, OCR, chunk
+        env:
+          FORCE_REBUILD: ${{ inputs.force_rebuild && '1' || '0' }}
+        run: python scripts/build.py
+      - uses: actions/cache@v4
+        with:
+          path: .hf-cache
+          key: hf-e5-small-v1
+      - name: Embed passages
+        run: npm install --no-audit --no-fund --silent && node scripts/embed.mjs
+      - name: Test 17 questions
+        continue-on-error: true
+        run: |
+          node scripts/test_queries.mjs | tee test-keyword.txt
+          node scripts/test_queries.mjs --smart | tee test-smart.txt
+          { echo '## Keyword'; echo '```'; cat test-keyword.txt; echo '```'; echo '## Smart'; echo '```'; cat test-smart.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Save extracted text back to the repo
+        run: |
+          git config user.name "rag-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry data
+          git diff --cached --quiet || (git commit -qm "Update extracted text [skip ci]" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

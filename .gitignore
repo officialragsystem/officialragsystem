@@ -1,0 +1,8 @@
+node_modules/
+.hf-cache/
+site/data/chunks.json
+site/data/docs.json
+site/data/emb.bin
+site/data/meta.json
+site/data/portals.json
+__pycache__/

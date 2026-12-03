@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Haryana Rules Search</title>
+<meta name="description" content="Search official Haryana education and civil service rules. Every answer is an exact passage with page and official link.">
+<meta name="theme-color" content="#1f4e79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Haryana Rules Search</h1>
+  <p class="sub">Exact passages from official documents. No AI-written answers.</p>
+</header>
+<main>
+  <form id="f" role="search">
+    <input id="q" type="search" placeholder="e.g. maternity leave for teachers / अर्जित अवकाश" autocomplete="off" enterkeyhint="search" aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+  <div class="chips" id="chips">
+    <button type="button" class="chip" data-g="edu" aria-pressed="false">Education</button>
+    <button type="button" class="chip" data-g="hcs" aria-pressed="false">Civil Service Rules</button>
+    <button type="button" class="chip" data-g="other" aria-pressed="false">Other</button>
+    <button type="button" class="chip" id="latest" aria-pressed="false">Latest only</button>
+  </div>
+  <label class="smart"><input type="checkbox" id="smart"> Smart search: matches meaning and Hindi (one-time download, about 120 MB)</label>
+  <div id="status" class="status">Loading documents…</div>
+  <div id="out"></div>
+  <details id="portalsBox">
+    <summary>Portals (login or link only)</summary>
+    <ul id="portals"></ul>
+  </details>
+  <details>
+    <summary>Documents covered</summary>
+    <p class="small" id="meta"></p>
+    <ul id="doclist" class="small"></ul>
+  </details>
+</main>
+<footer class="small">Always confirm with the official document before acting. Text from scanned pages is machine-read and can have errors.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
