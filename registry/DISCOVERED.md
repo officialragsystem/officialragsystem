@@ -1,57 +1,94 @@
 # Discovered official documents
 
-## child care leave
+## https://finhry.gov.in/document-category/civil-services-rules-2016-gazette-notification/
+
+- An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/02/202602191507258720.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/02/202602191137191771.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012572.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012522.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012569.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012540.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012592.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012541.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012551.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012533.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012585.pdf
+- post: Regarding Amendment in Rule 8.14 (b) of Punjab Financial Rules, Volume-I (Haryana State)- Insertion of format of Utilization Certificate. | https://finhry.gov.in/document/regarding-amendment-in-rule-8-14-b-of-punjab-financial-rules-volume-i-haryana-state-insertion-of-format-of-utilization-certificate/
+- post: Amendment in the Format of Last Pay Certificate defined under the Punjab Treasury Rules, Volume II | https://finhry.gov.in/document/amendment-in-the-format-of-last-pay-certificate-defined-under-the-punjab-treasury-rules-volume-ii/
+
+## https://finhry.gov.in/document-category/civil-services-rules-2016/
+
+- An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/02/202602191507258720.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/02/202602191137191771.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/20250723640937146.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/20250709335998769.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/20250709335998769.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/06/202506231330509235.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012440.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012468.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012450-1.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012469.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012468-1.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012430.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012418.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012464.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012427.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/06/202506231330509235.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/202507031139274414.pdf
+- post: Regarding Amendment in Rule 8.14 (b) of Punjab Financial Rules, Volume-I (Haryana State)- Insertion of format of Utilization Certificate. | https://finhry.gov.in/document/regarding-amendment-in-rule-8-14-b-of-punjab-financial-rules-volume-i-haryana-state-insertion-of-format-of-utilization-certificate/
+- post: Amendment in the Format of Last Pay Certificate defined under the Punjab Treasury Rules, Volume II | https://finhry.gov.in/document/amendment-in-the-format-of-last-pay-certificate-defined-under-the-punjab-treasury-rules-volume-ii/
+
+## https://haryanahealth.gov.in/service/medical-reimbursement/
+
+- SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
+- Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
+- Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
+- Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
+- Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/08/20250828495917251.pdf
+- SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
+- Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
+- Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
+- Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
+- Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/08/20250828495917251.pdf
+- SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
+- Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
+- Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
+- Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
+- Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/08/20250828495917251.pdf
+- SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
+- Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
+- Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
+- Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
+- Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
+- View | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/08/20250828495917251.pdf
+
+## https://schooleducationharyana.gov.in/clarification-on-child-care-leave-in-continuation-of%c2%b7-order-dated-13-07-2022-15-07-2022/
+
+- Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
+- Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
+- Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
+- Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
+
+## CCL
 
 - [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-5/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Establishment-III/Time%20frame%20to%20%20apply%20%20for%20medical%20leave%2C%20%20Child%20Care%20Leave%2C%20Earned%20Leave%20for%20Secretariat%20Establishment%20employees.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-III/12105.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/e_9140.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Publicity%20Branch/9172.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/9139.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-I/5416.pdf
-- [https://csharyana.gov.in] Time frame to apply for medical leave, Child Care leave and Earned leave for Secretariat Establishment Employees | https://csharyana.gov.in/time-frame-to-apply-for-medical-leave-child-care-leave-and-earned-leave-for-secretariat-establishment-employees/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Establishment-III/Time%20frame%20to%20%20apply%20%20for%20medical%20leave%2C%20%20Child%20Care%20Leave%2C%20Earned%20Leave%20for%20Secretariat%20Establishment%20employees.pdf
-- [https://csharyana.gov.in] Establishment-III | https://csharyana.gov.in/author/establishment-iii/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Establishment-III/Time%20frame%20to%20%20apply%20%20for%20medical%20leave%2C%20%20Child%20Care%20Leave%2C%20Earned%20Leave%20for%20Secretariat%20Establishment%20employees.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Establishment-III/Time%20frame%20to%20%20apply%20%20for%20medical%20leave%2C%20%20Child%20Care%20Leave%2C%20Earned%20Leave%20for%20Secretariat%20Establishment%20employees.pdf
-- [https://csharyana.gov.in] Application Form for Child Care Leave with Undertaking | https://csharyana.gov.in/application-form-for-child-care-leave-with-undertaking/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-III/12105.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-I/5416.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-III/12105.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Forms%20%26%20Procedures/Establishment-III/12105.pdf
-- [https://csharyana.gov.in] Withholding the LTC/HTC/Child Education Allowance / Child Care Leave/Annual Increment / Promotion / Loans of employees who were regularized under the policies 2014. | https://csharyana.gov.in/withholding-the-ltchtcchild-education-allowance-child-care-leaveannual-increment-promotion-loans-of-employees-who-were-regularized-under-the-policies-2014/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/e_9140.pdf
-- [https://csharyana.gov.in] General Services-I | https://csharyana.gov.in/author/general-services-i/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/e_9140.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/e_9140.pdf
-- [https://csharyana.gov.in] Regarding withholding the LTC/HTC/Child Education Allowance/child Care Leave/Annual Increments/Promotion/Loans of employees who were regularized under the Regularization Policies 2014 | https://csharyana.gov.in/regarding-withholding-the-ltchtcchild-education-allowancechild-care-leaveannual-incrementspromotionloans-of-employees-who-were-regularized-under-the-regularization-policies-2014/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Publicity%20Branch/9172.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/9139.pdf
-- [https://csharyana.gov.in] Publicity Branch | https://csharyana.gov.in/author/publicity-branch/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Publicity%20Branch/9172.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Publicity%20Branch/9172.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/9139.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/9139.pdf
 - [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-- [https://haryanahealth.gov.in] Introduction | https://haryanahealth.gov.in/about-department/introduction/
-    - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-    - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-    - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-    - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-    - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of Power to sanction Child Care leave upto 30 days (31.05.2022) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/05/2022053119.pdf
+- [https://schooleducationharyana.gov.in] PDF on search page: Transfer/Adjustment/Guest/Misc. Orders/CCL Orders. (15.04.2026) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2026/04/202604151488938434.pdf
 - [https://schooleducationharyana.gov.in] Clarification on Child Care Leave in continuation of· order dated 13.07.2022 (15.07.2022) | https://schooleducationharyana.gov.in/clarification-on-child-care-leave-in-continuation-of%c2%b7-order-dated-13-07-2022-15-07-2022/
     - PDF: Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
 - [https://schooleducationharyana.gov.in] Delegation of Power to sanction Child Care leave upto 30 days (31.05.2022) | https://schooleducationharyana.gov.in/delegation-of-power-to-sanction-child-care-leave-upto-30-days-31-05-2022/
     - PDF: CCL_Notice_31052022 | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/05/2022053165.pdf
 
-## single male child care leave
+## child care leave male
 
 - [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
 - [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
@@ -59,219 +96,25 @@
 - [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-
-## leave rules amendment
-
-- [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] PDF on search page: Amendment in Haryana Civil Services (Leave) Rules, 2016 for grant of Compensatory Leave to regular Group C and D employe | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/202507031139274414.pdf
-- [https://finhry.gov.in] PDF on search page: Regarding amendment in Haryana Civil Services (Leave) Rule ,2016 | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/20250709335998769.pdf
-- [https://finhry.gov.in] Regarding Amendment in Haryana Civil Services (Leave) Rules, 2016 | https://finhry.gov.in/regarding-amendment-in-haryana-civil-services-leave-rules-2016/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-    - PDF: Regarding Amendment in HCS Rules, 2016 (PDF, 346 Kb) | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2025/07/202507071755068889.pdf
-- [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-
-## medical reimbursement
-
-- [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-- [https://haryanahealth.gov.in] Medical Reimbursement | https://haryanahealth.gov.in/service/medical-reimbursement/
-    - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-    - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-    - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-    - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-    - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-    - PDF: View | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/08/20250828495917251.pdf
-- [https://haryanahealth.gov.in] Reimbursement with Insurance | https://haryanahealth.gov.in/service/reimbursement-with-insurance/
-    - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-    - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-    - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-    - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-    - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-    - PDF: View (689 KB) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023011241.pdf
-- [https://haryanahealth.gov.in] Reimbursement Policy | https://haryanahealth.gov.in/service/reimbursement-policy-2/
-    - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-    - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-    - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-    - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-    - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-    - PDF: View (4 KB) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023011268-1.pdf
-- [https://haryanahealth.gov.in] Administrative Setup | https://haryanahealth.gov.in/about-department/administrative-setup/
-    - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-    - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-    - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-    - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-    - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
 - [https://haryanahealth.gov.in] Introduction | https://haryanahealth.gov.in/about-department/introduction/
     - PDF: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
     - PDF: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
     - PDF: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
     - PDF: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
     - PDF: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of Power to sanction the medical reimbursement bills from reputed Hospital outside the approved list and NOC  | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121653-2.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of powers for medical reimbursement (Dated: 30.08.2010) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121633-2.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of Powers Regarding Medical Reimbursement (Dated: 25.05.2015) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121579.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Liberalization of Delegation of powers with respect to advance and reimbursement of medical claims (Dated: 25.08.2014) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121689-1.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Regarding amendment in the rate of reimbursement of medical bills related to Drishti Eye Hospital, Sector-11, Panchkula  | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121667-1.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of powers regarding reimbursement of medical claim update Rs.50,000/- (Dated: 30.08.2010) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121697-3.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Liberalization of Delegation of Powers with Respect to Advance and Reimbursement of Medical Claims (Dated: 25.08.2014) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121593.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Delegation of Powers Regarding Reimbursement of Medical Claim Update Rs.50,000/- (Dated: 27.07.2010) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121554.pdf
 
-## leave travel concession
+## 13.07.2022
 
 - [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech Budget | https://finhry.gov.in/finance-ministers-speech-budget/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-5/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/12/LTC-for-visit-home-town.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/16215.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15830.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15829.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Human-Resources-I/14738.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/General-Services-I/13631.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General-Services-I/13373.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Policies/Services-II/7241.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Policies/Services-II/5588.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Policies/Services-II/3331.pdf
-- [https://csharyana.gov.in] Leave Travel Concession (LTC) for visiting Home Town and any place in India for the State Government Employees and others. | https://csharyana.gov.in/leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-state-government-employees-and-others-2/
-    - PDF: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/12/LTC-for-visit-home-town.pdf
-- [https://csharyana.gov.in] General Services-I | https://csharyana.gov.in/author/general-services-i/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/12/LTC-for-visit-home-town.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/12/LTC-for-visit-home-town.pdf
-- [https://csharyana.gov.in] New scheme of Leave Travel Concession (LTC) for visiting Home Town and any place in India for the State Government Employees/Pensioners-submission of application/claim within the prescribed block period. | https://csharyana.gov.in/new-scheme-of-leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-state-government-employeespensioners-submission-of-applicationclaim-within-the-prescribed-block-period/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/16215.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/16215.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/16215.pdf
-- [https://csharyana.gov.in] Leave Travel Concession (LTC) for visiting Home Town and any place in India for the State Government Employees and others. | https://csharyana.gov.in/leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-state-government-employees-and-others/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15830.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15830.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15830.pdf
-- [https://csharyana.gov.in] Leave Travel Concession (LTC) for vising Home Town and any place in India for the State Government Employees and others. | https://csharyana.gov.in/leave-travel-concession-ltc-for-vising-home-town-and-any-place-in-india-for-the-state-government-employees-and-others/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15829.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15829.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15829.pdf
-- [https://csharyana.gov.in] New Scheme of Leave Travel Concession (LTC) for visiting Home Town and any place in India for the State Government Employees/Pensioners. | https://csharyana.gov.in/new-scheme-of-leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-state-government-employeespensioners/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Human-Resources-I/14738.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Human-Resources-I/14738.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Human-Resources-I/14738.pdf
-- [https://csharyana.gov.in] New scheme regulating Leave Travel Concession (LTC) for visiting Home  Town and any place in India for the State Government. | https://csharyana.gov.in/new-scheme-regulating-leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-state-government/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/General-Services-I/13631.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General-Services-I/13373.pdf
 - [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
 - [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-- [https://schooleducationharyana.gov.in] PDF on search page: Detailed information about drawl of Leave Travel Concession. (Dated: 06.02.2015) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2020/12/2020121677-3.pdf
-- [https://schooleducationharyana.gov.in] Regarding Leave Travel Concession (LTC) for visiting Home Town and any place in India for the Guest Teachers. (25.07.2025)) | https://schooleducationharyana.gov.in/regarding-leave-travel-concession-ltc-for-visiting-home-town-and-any-place-in-india-for-the-guest-teachers-25-07-2025/
-    - PDF: Regarding LTC for visiting home town and any place in India for Guest Teachers working in the Govt. schools of state | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2025/07/20250725575159634.pdf
-- [https://schooleducationharyana.gov.in] Regarding Leave Travel Concession (LTC) for Guest Teachers (22.06.2023) | https://schooleducationharyana.gov.in/regarding-leave-travel-concession-ltc-for-guest-teachers-22-06-2023/
-    - PDF: Guest_LTC_22062023 | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2023/06/2023062284.pdf
-
-## probation
-
-- [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/5427.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4818.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4700.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/3881.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1885.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1884.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1882.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1880.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1879.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1877.pdf
-- [https://csharyana.gov.in] District Posting of IAS probationers of 2015 batch | https://csharyana.gov.in/district-posting-of-ias-probationers-of-2015-batch/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/5427.pdf
-- [https://csharyana.gov.in] Services - II | https://csharyana.gov.in/author/services-ii/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/5427.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/5427.pdf
-- [https://csharyana.gov.in] Postings/transfers of IAS Probationers | https://csharyana.gov.in/postingstransfers-of-ias-probationers/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4818.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4818.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4818.pdf
-- [https://csharyana.gov.in] Deputation of IAS Probationer for Suraj Khund Mela. | https://csharyana.gov.in/deputation-of-ias-probationer-for-suraj-khund-mela/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4700.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4700.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/4700.pdf
-- [https://csharyana.gov.in] Posting/transfer of IAS Probationers | https://csharyana.gov.in/postingtransfer-of-ias-probationers/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/3881.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/3881.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Transfers%20and%20Promotions/Services-II/3881.pdf
-- [https://csharyana.gov.in] General Services-I | https://csharyana.gov.in/author/general-services-i/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1885.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1885.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1884.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/General%20Services-I/1884.pdf
-- [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-
-## station leave
-
-- [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-5/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech Budget | https://finhry.gov.in/finance-ministers-speech-budget/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Services-II/7483.pdf
-- [https://csharyana.gov.in] Instructions regarding station leave- furnishing of contact details | https://csharyana.gov.in/instructions-regarding-station-leave-furnishing-of-contact-details/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Services-II/7483.pdf
-- [https://csharyana.gov.in] Services - II | https://csharyana.gov.in/author/services-ii/
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Services-II/7483.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Instructions/Services-II/7483.pdf
-- [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
-
-## national pension system
-
-- [https://finhry.gov.in] PDF on search page: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-5/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-4/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-3/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech-2/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech | https://finhry.gov.in/finance-ministers-speech/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://finhry.gov.in] Finance Minister’s Speech Budget | https://finhry.gov.in/finance-ministers-speech-budget/
-    - PDF: An Introduction to Budget | https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012484.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/10/AIS-NPS-Rules-20261.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Services-I/13867.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13614.pdf
-- [https://csharyana.gov.in] PDF on search page: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13613.pdf
-- [https://csharyana.gov.in] All India Services (Implementation of National Pension System) Rules, 2026. | https://csharyana.gov.in/all-india-services-implementation-of-national-pension-system-rules-2026/
-    - PDF: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/10/AIS-NPS-Rules-20261.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/10/AIS-NPS-Rules-20261.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/wp-content/uploads/2026/10/AIS-NPS-Rules-20261.pdf
-- [https://csharyana.gov.in] Coverage under All India Services (Death Cum Retirement Benefits) Rules, 1958, in place of National Pension System, of those members of all India Services who were recruited against the posts/vacancies advertised/notified on or before 22.12.2003. | https://csharyana.gov.in/coverage-under-all-india-services-death-cum-retirement-benefits-rules-1958-in-place-of-national-pension-system-of-those-members-of-all-india-services-who-were-recruited-against-the-postsvacancies-adve/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Services-I/13867.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Services-I/13867.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Circular-%26-Instructions/Services-I/13867.pdf
-- [https://csharyana.gov.in] Draft (Implementation of National Pension System) Rules, 2023. | https://csharyana.gov.in/draft-implementation-of-national-pension-system-rules-2023/
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13614.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13613.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13614.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13614.pdf
-- [https://csharyana.gov.in] View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13613.pdf
-    - PDF: View / Download PDF | https://csharyana.gov.in/WriteReadData/Rules/Services-I/13613.pdf
-- [https://haryanahealth.gov.in] PDF on search page: SPIO List | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/10/202310111289915013.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Rules amendment of OTA ( 17.4. 2026) | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2026/05/202605182093344433.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Package Rates and Implants | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2025/06/202506101246254785.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Checklist For 24×7 Accidents And Emergency | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2023/01/2023012331-1.pdf
-- [https://haryanahealth.gov.in] PDF on search page: Covid | https://cdnbbsr.s3waas.gov.in/s31177967c7957072da3dc1db4ceb30e7a/uploads/2024/05/20240521412458758.pdf
+- [https://schooleducationharyana.gov.in] PDF on search page: Regarding Economy Measures (13.07.2022) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071333.pdf
+- [https://schooleducationharyana.gov.in] PDF on search page: Transfer/Adjustment/Guest/Misc. Orders (13.07.2022) | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071322.pdf
+- [https://schooleducationharyana.gov.in] PDF on search page: Seniority List of HT/PRT/JBT Teachers (batch 1995 to 2011) on the basis of data on MIS Portal as on 16.06.2022 (16.06.20 | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/06/2022071366.pdf
+- [https://schooleducationharyana.gov.in] Clarification on Child Care Leave in continuation of· order dated 13.07.2022 (15.07.2022) | https://schooleducationharyana.gov.in/clarification-on-child-care-leave-in-continuation-of%c2%b7-order-dated-13-07-2022-15-07-2022/
+    - PDF: Notice_CCL | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071591.pdf
+- [https://schooleducationharyana.gov.in] Regarding Updation of EPF/ESI data of Contractual Manpower (13.07.2022) | https://schooleducationharyana.gov.in/regarding-updation-of-epf-esi-data-of-contractual-manpower-13-07-2022/
+    - PDF: Notice_HKRNL130722 | https://cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2022/07/2022071339.pdf
