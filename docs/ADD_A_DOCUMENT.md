@@ -25,9 +25,15 @@ Every change rebuilds the search automatically in 5 to 30 minutes. Check progres
 
 ## Way 3: the website blocks GitHub (row shows `failed` in `data/fetch_status.csv`)
 1. On your laptop, open the PDF link in a browser and save the file.
-2. Rename it to the row's id, for example `R087.pdf`.
-3. Open https://github.com/officialragsystem/officialragsystem/tree/main/data/uploads → **Add file** → **Upload files** → drop the PDF → **Commit changes**.
-   The build then uses your copy but still links to the official URL. Keep each PDF under 100 MB.
+2. Rename it to the row's id, for example `R001.pdf`.
+3. Open https://github.com/officialragsystem/officialragsystem/releases → **Draft a new release**
+   (first time only; later open the existing **uploads** release → pencil icon **Edit**).
+   - **Choose a tag** → type `uploads` → **Create new tag: uploads on publish**
+   - **Release title**: `uploads`
+   - Drag the PDF into **Attach binaries by dropping them here** (files up to 2 GB are fine).
+   - Click **Publish release** (or **Update release**).
+4. Run the build: Actions tab → **Build search and publish** → **Run workflow** → green **Run workflow**.
+   The search uses your copy but still links to the official URL.
 
 ## Rules
 - Official links only. Never upload student data, passwords or keys.

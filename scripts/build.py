@@ -24,6 +24,7 @@ REG = ROOT / "registry" / "registry.csv"
 TEXT = ROOT / "data" / "text"
 UPLOADS = ROOT / "data" / "uploads"   # PDFs uploaded by the laptop script when a site blocks GitHub
 OUT = ROOT / "site" / "data"
+RELEASE = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "officialragsystem/officialragsystem") + "/releases/download/uploads"
 SKIP_STATUS = {"out_of_scope", "unreachable", "mislabeled", "loads", "login_only"}
 LATEST = {"current", "current_base", "current_amendment", "current_unverified",
           "current_only_known_edition", "current_best_available", "current_instruction", "reference"}
@@ -251,7 +252,18 @@ def main():
             if upload.exists():
                 raw, ctype = upload.read_bytes(), "application/pdf"
             else:
-                raw, ctype = fetch(url)
+                try:
+                    raw, ctype = fetch(url)
+                except Exception as e:
+                    # site blocks GitHub: use a copy the user attached to the "uploads" release
+                    try:
+                        r = requests.get(f"{RELEASE}/{rid}.pdf", headers=UA, timeout=(15, 300))
+                        if r.status_code != 200:
+                            raise e
+                        raw, ctype = r.content, "application/pdf"
+                        print("    using copy from uploads release", flush=True)
+                    except requests.RequestException:
+                        raise e
             sha = hashlib.sha256(raw).hexdigest()
             if cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET and not cached["sha256"].startswith("partial")):
                 status.append([rid, "unchanged", ""])
