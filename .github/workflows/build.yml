@@ -66,6 +66,7 @@ jobs:
           ADD_STATUS: ${{ inputs.add_status }}
         run: python scripts/add_row.py
       - name: Fetch, extract, OCR, chunk
+        timeout-minutes: 120
         env:
           FORCE_REBUILD: ${{ inputs.force_rebuild && '1' || '0' }}
         run: python scripts/build.py
@@ -74,6 +75,7 @@ jobs:
           path: .hf-cache
           key: hf-e5-small-v1
       - name: Embed passages
+        timeout-minutes: 40
         run: npm install --no-audit --no-fund --silent && node scripts/embed.mjs
       - name: Test 17 questions
         continue-on-error: true
@@ -82,11 +84,12 @@ jobs:
           node scripts/test_queries.mjs --smart | tee test-smart.txt
           { echo '## Keyword'; echo '```'; cat test-keyword.txt; echo '```'; echo '## Smart'; echo '```'; cat test-smart.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Save extracted text back to the repo
+        if: always()
         run: |
           git config user.name "rag-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add registry data
-          git diff --cached --quiet || (git commit -qm "Update extracted text [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -qm "Update extracted text [skip ci]" && git pull --rebase -q && git push)
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
 

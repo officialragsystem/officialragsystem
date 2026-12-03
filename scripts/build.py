@@ -30,6 +30,9 @@ LATEST = {"current", "current_base", "current_amendment", "current_unverified",
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 FORCE = os.environ.get("FORCE_REBUILD") == "1"
 OCR_WORKERS = os.cpu_count() or 2
+BUDGET = float(os.environ.get("BUDGET_MIN", "100")) * 60   # stop starting new documents after this; next run continues
+MAX_OCR_PAGES = int(os.environ.get("MAX_OCR_PAGES", "400"))  # per document
+T0 = time.time()
 
 STOP_EN = set("the of and to in a be or by is for on any shall as with such which that under this be from at an not may".split())
 
@@ -54,10 +57,10 @@ def status_label(s):
 # ---------- fetch ----------
 def fetch(url):
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         for verify in (True, False):
             try:
-                r = requests.get(url, headers=UA, timeout=(20, 180), verify=verify)
+                r = requests.get(url, headers=UA, timeout=(15, 90), verify=verify)
                 if r.status_code == 200 and r.content:
                     return r.content, r.headers.get("content-type", "")
                 last = f"HTTP {r.status_code}"
@@ -117,7 +120,7 @@ def ocr_page(pdf, n):
 
 def extract_pdf(pdf):
     pages = pdf_pages_text(pdf)
-    todo = [i for i, t in enumerate(pages) if needs_ocr(t)]
+    todo = [i for i, t in enumerate(pages) if needs_ocr(t)][:MAX_OCR_PAGES]
     result = [{"n": i + 1, "text": t, "m": "t"} for i, t in enumerate(pages)]
     if todo:
         print(f"    OCR {len(todo)} of {len(pages)} pages", flush=True)
@@ -218,7 +221,10 @@ def main():
         cached = json.loads(cache.read_text("utf-8")) if cache.exists() else None
         if cached and cached.get("url") != url:
             cached = None
-        print(f"{rid} {row['title'][:70]}", flush=True)
+        print(f"{rid} {row['title'][:70]}  [{int(time.time() - T0)}s]", flush=True)
+        if time.time() - T0 > BUDGET and not cached:
+            status.append([rid, "deferred", "time budget used; next run continues"])
+            continue
         try:
             upload = UPLOADS / f"{rid}.pdf"
             if upload.exists():
@@ -226,7 +232,7 @@ def main():
             else:
                 raw, ctype = fetch(url)
             sha = hashlib.sha256(raw).hexdigest()
-            if cached and cached["sha256"] == sha and not FORCE:
+            if cached and (cached["sha256"] == sha and not FORCE or time.time() - T0 > BUDGET):
                 status.append([rid, "unchanged", ""])
             else:
                 if raw[:5] == b"%PDF-":
