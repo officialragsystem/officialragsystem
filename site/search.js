@@ -14,6 +14,8 @@ const SYN = [
   [/\bcl\b/, 'casual leave'], [/\bccl\b|child care/, 'child care leave'], [/\bda\b/, 'dearness allowance'],
   [/\bhra\b/, 'house rent allowance'], [/\bgpf\b/, 'general provident fund'], [/\bta\b/, 'travelling allowance'],
   [/\bmacp\b|\bacp\b/, 'assured career progression'], [/\brti\b/, 'information public information officer'],
+  [/time limit|how many days|within how long|reply|respond/, 'within days period'], [/encash|नकदीकरण|नकद/, 'encashment'],
+  [/\bpio\b/, 'public information officer'], [/first appeal|appellate/, 'appeal appellate authority'],
   [/\brte\b/, 'right children free compulsory education'], [/\bnoc\b/, 'permission'], [/\bvrs\b|voluntary retire/, 'voluntary retirement'],
   [/gratuity/, 'gratuity death retirement'], [/maternity/, 'maternity leave'], [/paternity/, 'paternity leave'],
   [/suspend|suspension/, 'suspension subsistence allowance'], [/increment/, 'increment pay'], [/commut/, 'commutation pension'],
@@ -86,9 +88,12 @@ export class Engine {
     const extra = new Set();
     for (const [re, add] of SYN) if (re.test(low)) for (const t of tokens(add)) extra.add(t);
     const rm = q.match(/\brule\s*(\d{1,3}[a-z]?)/i);
-    const groups = main.map(t => this.expand(t));          // each query word -> alternatives
-    for (const t of extra) if (!main.includes(t)) groups.push([t]);
-    return { groups, nMain: main.length, rule: rm ? 'rule' + rm[1].toLowerCase() : null };
+    const deva = (q.match(/[\u0900-\u097F]/g) || []).length > q.replace(/\s/g, '').length / 2;
+    let first = main, second = [...extra].filter(t => !main.includes(t));
+    if (deva && second.length) [first, second] = [second, main];   // Hindi query: search the English terms first
+    const groups = first.map(t => this.expand(t));          // each query word -> alternatives
+    for (const t of second) groups.push([t]);
+    return { groups, nMain: first.length, rule: rm ? 'rule' + rm[1].toLowerCase() : null };
   }
   keyword(q, allowed) {
     const { groups, nMain, rule } = this.parse(q);
@@ -131,7 +136,7 @@ export class Engine {
       if (!allowed(i)) continue;
       let s = 0; const o = i * D;
       for (let k = 0; k < D; k++) s += qv[k] * E[o + k];
-      out.push({ i, s: s / 127 });
+      out.push({ i, s: s / (127 * 127) });
     }
     out.sort((a, b) => b.s - a.s);
     return out.slice(0, 200);
@@ -159,7 +164,7 @@ export class Engine {
     const mainCov = top ? kw.mainCov(top.i) : 0;
     const confident = !!top && (
       (kw.nMain > 0 && mainCov >= 0.6 && kw.list.length > 0) ||
-      (sem && topCos >= 0.86));
+      (sem && topCos >= 0.88));
     const perDocCount = new Map(), results = [];
     for (const x of ranked) {
       const di = this.chunks[x.i][0];
