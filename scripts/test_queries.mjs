@@ -1,4 +1,4 @@
-// Runs 15 realistic questions (plus 2 checks) against the built index, keyword-only and with smart search.
+// Runs realistic questions (general + one per leave type and penalty category) against the built index, keyword-only and with smart search.
 import fs from 'node:fs';
 import { Engine } from '../site/search.js';
 const docs = JSON.parse(fs.readFileSync('site/data/docs.json', 'utf8'));
@@ -22,6 +22,30 @@ const T = [
   ['time limit for public information officer to reply', ['R085', 'R086']],
   ['cricket world cup final score', null],
   ['अर्जित अवकाश का नकदीकरण', ['R007', 'R021']],
+  // category questions: [question, documents, expected category, rule numbers (any; null = do not check)]
+  ['give rule for one third 1/3 c. leave(casual leave)', ['R007', 'R021'], 'leave/casual/third', ['77', '78', '73']],
+  ['1/3 day casual leave for late coming', ['R007', 'R021'], 'leave/casual/third', ['77', '78', '73']],
+  ['half day casual leave', ['R007', 'R021'], 'leave/casual/half', ['77', '78', '73']],
+  ['how many casual leaves in a year', ['R007', 'R021', 'R029', 'R046'], 'leave/casual', null],
+  ['special casual leave for blood donation', ['R007', 'R021'], 'leave/casual/special', null],
+  ['CCL rules', ['R007', 'R021', 'R015', 'R083'], 'leave/ccl', ['46', '40']],
+  ['extraordinary leave limit', ['R007', 'R021'], 'leave/eol', ['40', '41', '42', '36', '37']],
+  ['EOL without medical certificate', ['R007', 'R021'], 'leave/eol', null],
+  ['study leave conditions', ['R007', 'R021'], 'leave/study', ['50', '51', '52', '53', '46', '47', '48', '49']],
+  ['abortion leave', ['R007', 'R021'], 'leave/abortion', null],
+  ['miscarriage leave for female employee', ['R007', 'R021'], 'leave/abortion', null],
+  ['paternity leave days', ['R007', 'R021'], 'leave/paternity', ['47', '43']],
+  ['child adoption leave', ['R007', 'R021'], 'leave/adoption', ['45', '41', '42']],
+  ['half pay leave', ['R007', 'R021'], 'leave/halfpay', null],
+  ['commuted leave', ['R007', 'R021'], 'leave/commuted', ['38', '34']],
+  ['leave not due', ['R007', 'R021'], 'leave/notdue', ['39', '35']],
+  ['hospital leave', ['R007', 'R021'], 'leave/hospital', ['48', '44']],
+  ['earned leave for vacation department teachers', ['R007', 'R021', 'R029'], 'leave/vacation', null],
+  ['compensatory leave', ['R016', 'R007', 'R021'], 'leave/compensatory', null],
+  ['major penalties list', ['R011', 'R025'], 'discipline/major', ['4', '3']],
+  ['minor penalty procedure', ['R011', 'R025', 'R029'], 'discipline/minor', null],
+  ['आकस्मिक अवकाश आधा दिन', ['R007', 'R021'], 'leave/casual/half', null],
+  ['शिशु देखभाल अवकाश', ['R007', 'R021', 'R015', 'R083'], 'leave/ccl', null],
 ];
 let embed = null;
 if (fs.existsSync('site/data/emb.bin') && process.argv.includes('--smart')) {
@@ -32,13 +56,20 @@ if (fs.existsSync('site/data/emb.bin') && process.argv.includes('--smart')) {
   embed = async (q) => Array.from((await ex('query: ' + q, { pooling: 'mean', normalize: true })).data, x => x * 127);
 }
 let pass = 0; const lines = [];
-for (const [q, want] of T) {
+for (const [q, want, cat, rules] of T) {
   const r = eng.search(q, { qv: embed ? await embed(q) : null });
   const top = r.results.slice(0, 3).map(x => docs[chunks[x.i][0]].id);
-  const ok = want === null ? !r.confident : r.confident && want.some(w => top.includes(w));
+  let ok = want === null ? !r.confident : r.confident && want.some(w => top.includes(w));
+  let why = '';
+  if (ok && cat) {   // the category must be detected and the first answer must be filed under it
+    const first = r.results[0];
+    if (!r.detected.some(d => d === cat || d.startsWith(cat + '/'))) { ok = false; why = ` [category not detected: ${r.detected.join(',') || 'none'}]`; }
+    else if (!eng.inTopic(first.i, cat)) { ok = false; why = ' [first answer not in category]'; }
+    else if (rules && !r.results.slice(0, 3).some(x => rules.includes(String(chunks[x.i][2])))) { ok = false; why = ` [rule not in top 3]`; }
+  }
   if (ok) pass++;
   const c = r.results[0] ? chunks[r.results[0].i] : null;
-  lines.push(`${ok ? 'PASS' : 'FAIL'} | ${q} | conf=${r.confident} cov=${r.mainCov.toFixed(2)} cos=${r.topCos.toFixed(3)} | top3=${top.join(',')} | ` +
+  lines.push(`${ok ? 'PASS' : 'FAIL'} | ${q}${why} | cat=${r.detected.join(',')} | conf=${r.confident} cov=${r.mainCov.toFixed(2)} cos=${r.topCos.toFixed(3)} | top3=${top.join(',')} | ` +
     (c ? `${docs[c[0]].id} p${c[1]} rule ${c[2]} :: ${c[4].replace(/\s+/g, ' ').slice(0, 140)}` : '-'));
 }
 console.log(lines.join('\n'));
