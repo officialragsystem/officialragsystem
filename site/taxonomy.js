@@ -224,6 +224,8 @@ export function detectTopics(q) {
     return depth(id) === 2 || hit.has(parentOf(p)) || BY_ID.get(id).need === 1;
   }).filter(id => depth(id) === 1 || !id.startsWith('leave/casual/') || hit.has('leave/casual') || hit.has('leave'));
   const leaves = keep.filter(id => !keep.some(k => k !== id && k.startsWith(id + '/')));
-  leaves.sort((a, b) => depth(b) - depth(a));
+  // most specific first; on a tie, the topic named by the longer phrase ("education code" beats "school")
+  const named = (id) => { const m = low.match(BY_ID.get(id.split('/')[0]).q); return m ? m[0].length : 0; };
+  leaves.sort((a, b) => depth(b) - depth(a) || named(b) - named(a));
   return leaves.slice(0, 3);
 }
