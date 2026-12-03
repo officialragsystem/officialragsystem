@@ -38,6 +38,20 @@ def main():
     lines = ["# Discovered official documents", ""]
     for w in words:
         lines += [f"## {w}", ""]
+        if w.startswith("http"):          # a page: list every PDF on it (and on its page/2 .. page/4)
+            for n in range(1, 5):
+                u = w if n == 1 else w.rstrip("/") + f"/page/{n}/"
+                html = get(u)
+                if not html:
+                    break
+                for t, h in pdfs(html, u):
+                    lines.append(f"- {t} | {h}")
+                for a in BeautifulSoup(html, "html.parser").select("a[href]"):
+                    t, h = a.get_text(" ", strip=True), urljoin(u, a["href"])
+                    if len(t) > 25 and h.startswith(u.split("/")[0] + "//" + u.split("/")[2]) and not h.lower().endswith(".pdf") and "/document/" in h:
+                        lines.append(f"- post: {t} | {h}")
+            lines.append("")
+            continue
         for site in SITES:
             html = get(f"{site}/?s={quote_plus(w)}")
             if not html:
