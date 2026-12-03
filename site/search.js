@@ -170,7 +170,7 @@ export class Engine {
       return true;
     };
     const detected = auto ? detectTopics(q).filter(id => !topic || id === topic || id.startsWith(topic + '/')) : [];
-    const fit = (i) => detected.length ? Math.max(...detected.map(id => this.topicFit(i, id))) : 0;
+    const fit = (i) => detected.length ? Math.max(...detected.map((id, n) => this.topicFit(i, id) * (n ? 0.6 : 1))) : 0;   // first-named category counts most
     if (!q.trim() && topic) return this.browse(topic, allowed, k);
     const kw = this.keyword(q, allowed);
     if (detected.length) {   // passages filed under the detected category go first
