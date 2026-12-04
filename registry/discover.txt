@@ -1,0 +1,8 @@
+# One search word or phrase per line, or a page link (lists every PDF on it). Pushing a change runs .github/workflows/discover.yml
+https://finhry.gov.in/document-category/civil-services-rules-2016-gazette-notification/
+https://finhry.gov.in/document-category/civil-services-rules-2016/
+https://haryanahealth.gov.in/service/medical-reimbursement/
+https://schooleducationharyana.gov.in/clarification-on-child-care-leave-in-continuation-of%c2%b7-order-dated-13-07-2022-15-07-2022/
+CCL
+child care leave male
+13.07.2022

@@ -37,7 +37,7 @@ export const TAX = [
   { id: 'leave/maternity', en: 'Maternity leave', hi: 'मातृत्व / प्रसूति अवकाश', k: R('maternity leave'), q: R('maternity|pregnan|delivery|मातृत्व|प्रसूति'), need: 1 },
   { id: 'leave/abortion', en: 'Miscarriage / abortion leave', hi: 'गर्भपात अवकाश', k: R('miscarriage|abortion'), q: R('abortion|miscarriage|गर्भपात|गर्भस्राव'), need: 1 },
   { id: 'leave/paternity', en: 'Paternity leave', hi: 'पितृत्व अवकाश', k: R('paternity leave'), q: R('paternity|paternal|पितृत्व'), need: 1 },
-  { id: 'leave/ccl', en: 'Child care leave (CCL)', hi: 'शिशु देखभाल अवकाश', k: R('child care leave'), q: R('\\bccl\\b|child ?care|शिशु देखभाल|बाल देखभाल'), need: 1 },
+  { id: 'leave/ccl', en: 'Child care leave (CCL)', hi: 'शिशु देखभाल अवकाश', k: R('child care leave|शिशु देखभाल अवकाश'), q: R('\\bccl\\b|child ?care|शिशु देखभाल|बाल देखभाल'), need: 1 },
   { id: 'leave/adoption', en: 'Child adoption leave', hi: 'दत्तक ग्रहण अवकाश', k: R('adoption leave|child adoption|adopt(ed|ion) (of a )?child'), q: R('adopt|दत्तक|गोद'), need: 1 },
   { id: 'leave/study', en: 'Study leave', hi: 'अध्ययन अवकाश', k: R('study leave|study allowance'), q: R('study leave|study allowance|higher studies|अध्ययन'), need: 1 },
   { id: 'leave/hospital', en: 'Hospital leave', hi: 'अस्पताल अवकाश', k: R('hospital leave'), q: R('hospital leave'), need: 1 },
@@ -67,7 +67,7 @@ export const TAX = [
   { id: 'allowance/hra', en: 'House rent allowance', hi: 'मकान किराया भत्ता', k: R('house rent allowance'), q: R('\\bhra\\b|house rent|मकान किराया'), need: 1 },
   { id: 'allowance/ltc', en: 'Leave travel concession', hi: 'अवकाश यात्रा रियायत', k: R('leave travel concession|\\bltc\\b'), q: R('\\bltc\\b|leave travel'), need: 1 },
   { id: 'allowance/children', en: 'Children education allowance', hi: 'बाल शिक्षा भत्ता', k: R('children education allowance|hostel subsidy'), q: R('children education|hostel subsidy|बाल शिक्षा'), need: 1 },
-  { id: 'allowance/medical', en: 'Medical allowance / reimbursement', hi: 'चिकित्सा भत्ता', k: R('medical allowance|medical reimbursement|fixed medical'), q: R('medical (allowance|reimburse)|चिकित्सा'), need: 1 },
+  { id: 'allowance/medical', home: R('Medical reimbursement'), en: 'Medical allowance / reimbursement', hi: 'चिकित्सा भत्ता', k: R('medical allowance|medical reimbursement|reimbursement of medical|medical claims?|medical advance|package rates|empanell?ed hospital|fixed medical'), q: R('medical (allowance|reimburse)|चिकित्सा'), need: 1 },
   { id: 'allowance/advance', en: 'Advances (house, vehicle, festival)', hi: 'अग्रिम', k: R('house building advance|(motor|car|scooter|vehicle|computer|festival) advance|advance for (the )?(purchase|construction)'), q: R('house building|vehicle advance|car advance|festival advance|computer advance|गृह निर्माण'), need: 1 },
   { id: 'allowance/other', en: 'Other allowances (conveyance, special, washing)', hi: 'अन्य भत्ते', k: R('conveyance allowance|special allowance|washing allowance|uniform allowance|cash handling|risk allowance|night duty'), q: R('conveyance|special allowance|washing|uniform|cash handling|risk allowance|night duty'), need: 1 },
 

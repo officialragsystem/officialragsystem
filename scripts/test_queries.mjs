@@ -46,6 +46,25 @@ const T = [
   ['minor penalty procedure', ['R011', 'R025', 'R029'], 'discipline/minor', null],
   ['आकस्मिक अवकाश आधा दिन', ['R007', 'R021'], 'leave/casual/half', null],
   ['शिशु देखभाल अवकाश', ['R007', 'R021', 'R015', 'R083'], 'leave/ccl', null],
+  // everyday service questions (sweep 2026-12-03)
+  ['CCL', ['R007', 'R021'], 'leave/ccl', ['46']],
+  ['how many days child care leave', ['R007', 'R021'], 'leave/ccl', ['46']],
+  ['maternity leave 180 days', ['R007', 'R021'], 'leave/maternity', null],
+  ['paternity leave 15 days', ['R007', 'R021'], 'leave/paternity', ['47']],
+  ['earned leave encashment', ['R007', 'R021'], 'leave/earned/encashment', null],
+  ['leave travel concession home town', ['R003', 'R017'], 'allowance/ltc', null],
+  ['family pension', ['R009', 'R023'], 'pension/family', null],
+  ['GPF withdrawal', ['R008', 'R022', 'R075', 'R082'], 'gpf/withdrawal', null],
+  ['gratuity', ['R009', 'R023'], 'pension/gratuity', null],
+  ['house rent allowance', ['R006'], 'allowance/hra', null],
+  ['joining time', ['R003', 'R017'], 'service/joining', null],
+  ['dearness allowance', ['R006'], 'allowance/da', null],
+  ['ACP scale', ['R004', 'R020'], 'pay/acp', null],
+  ['extension of probation', ['R056', 'R003', 'R017', 'R019'], 'service/probation', null],
+  ['CCL application form', ['R090'], 'leave/ccl', null],
+  ['CCL sanction by DEO', ['R087', 'R088'], 'leave/ccl', null],
+  ['medical reimbursement', ['R091', 'R092', 'R093'], 'allowance/medical', null],
+  ['medical reimbursement package rates empanelled hospital', ['R091', 'R092'], 'allowance/medical', null],
 ];
 let embed = null;
 if (fs.existsSync('site/data/emb.bin') && process.argv.includes('--smart')) {

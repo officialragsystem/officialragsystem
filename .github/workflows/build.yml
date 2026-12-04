@@ -17,7 +17,7 @@ on:
       add_category:
         description: "Category"
         type: choice
-        options: ["Other", "Haryana Education Code", "Haryana School Education Rules", "Haryana School Education Act 1995", "RTE", "RTI", "HCS Rules 2016 - General", "HCS Rules 2016 - Pay", "HCS Rules 2016 - Leave", "HCS Rules 2016 - TA", "HCS Rules 2016 - Allowances", "HCS Rules 2016 - GPF", "HCS Rules 2016 - Pension", "HCS Rules 2016 - Conduct", "HCS Rules 2016 - Punishment and Appeal"]
+        options: ["Other", "Haryana Education Code", "Haryana School Education Rules", "Haryana School Education Act 1995", "RTE", "RTI", "HCS Rules 2016 - General", "HCS Rules 2016 - Pay", "HCS Rules 2016 - Leave", "HCS Rules 2016 - TA", "HCS Rules 2016 - Allowances", "HCS Rules 2016 - GPF", "HCS Rules 2016 - Pension", "HCS Rules 2016 - Conduct", "HCS Rules 2016 - Punishment and Appeal", "Medical reimbursement"]
         default: "Other"
       add_date:
         description: "Date of the document (YYYY-MM-DD)"
@@ -82,6 +82,7 @@ jobs:
       - name: Test questions (general + every leave type)
         continue-on-error: true
         run: |
+          node scripts/test_websearch.mjs | tail -1
           node scripts/test_queries.mjs | tee test-keyword.txt
           node scripts/test_queries.mjs --smart | tee test-smart.txt
           { echo '## Keyword'; echo '```'; cat test-keyword.txt; echo '```'; echo '## Smart'; echo '```'; cat test-smart.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

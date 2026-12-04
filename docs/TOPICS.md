@@ -25,4 +25,4 @@ Leave has: Casual leave (Full day and yearly limit, Half day, One-third day, Spe
 
 ## Tests
 
-`scripts/test_queries.mjs` has 40 questions, including one per leave type and major/minor penalties. A category question passes only if the category is detected, the first answer is filed under it, and (where given) the expected rule number is in the top 3. Results appear on the GitHub Actions run page under "Test questions".
+`scripts/test_queries.mjs` has 58 questions, including one per leave type, major/minor penalties, everyday service questions (CCL, encashment, LTC, pension, GPF, HRA, DA, ACP, probation) and medical reimbursement. `scripts/test_websearch.mjs` checks the official-site search buttons. A category question passes only if the category is detected, the first answer is filed under it, and (where given) the expected rule number is in the top 3. Results appear on the GitHub Actions run page under "Test questions".
