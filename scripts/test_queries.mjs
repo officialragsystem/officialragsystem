@@ -5,7 +5,7 @@ const docs = JSON.parse(fs.readFileSync('site/data/docs.json', 'utf8'));
 const chunks = JSON.parse(fs.readFileSync('site/data/chunks.json', 'utf8'));
 const eng = new Engine(docs, chunks);
 const T = [
-  ['Education Code: grant-in-aid conditions for aided schools', ['R001']],
+  ['grant-in-aid conditions for aided schools', ['R029', 'R046', 'R001']],
   ['recognition of a private school conditions', ['R029', 'R001']],
   ['maternity leave for female government employee', ['R007', 'R021', 'R015', 'R016', 'R083']],
   ['encashment of earned leave at retirement', ['R007', 'R021']],
