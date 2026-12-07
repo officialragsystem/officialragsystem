@@ -67,7 +67,7 @@ R077,unchanged,
 R078,unchanged,
 R079,unchanged,
 R080,unchanged,
-R081,failed_using_cache,ChunkedEncodingError
+R081,unchanged,
 R082,unchanged,
 R083,unchanged,
 R084,unchanged,
@@ -80,5 +80,7 @@ R090,unchanged,
 R091,unchanged,
 R092,unchanged,
 R093,unchanged,
-R094,updated,16 pages
-R095,updated,116 pages
+R094,unchanged,
+R095,unchanged,
+R097,updated,1 pages
+R101,updated,6 pages
