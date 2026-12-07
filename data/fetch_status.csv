@@ -1,5 +1,4 @@
 id,result,detail
-R001,unchanged,
 R002,skipped,unreachable
 R003,unchanged,
 R004,unchanged,
@@ -68,7 +67,7 @@ R077,unchanged,
 R078,unchanged,
 R079,unchanged,
 R080,unchanged,
-R081,unchanged,
+R081,failed_using_cache,ChunkedEncodingError
 R082,unchanged,
 R083,unchanged,
 R084,unchanged,
@@ -81,3 +80,5 @@ R090,unchanged,
 R091,unchanged,
 R092,unchanged,
 R093,unchanged,
+R094,updated,16 pages
+R095,updated,116 pages
